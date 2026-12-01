@@ -1,0 +1,6 @@
+{
+  "dispatch_host": "dispatch.staging.harbor.invalid",
+  "queue_depth": 32,
+  "retry_seconds": 15,
+  "dry_run": true
+}

@@ -1,0 +1,6 @@
+{
+  "dispatch_host": "unset",
+  "queue_depth": 256,
+  "retry_seconds": 60,
+  "dry_run": false
+}

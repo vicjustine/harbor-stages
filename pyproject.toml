@@ -1,0 +1,12 @@
+[project]
+name = "harbor"
+version = "1.2.0"
+description = "Harbor dispatch configuration service"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
